@@ -44,14 +44,15 @@ console.log(getDeliveryPrice('standard')); // 80
 console.log(getDeliveryPrice('express')); // 150
 console.log(getDeliveryPrice('drone')); // -1
 
+//task4
 function showPackingProgress(quantity) {
-  for (let i = 1; i <= quantity; i += 1) {
-    console.log(`Пакуємо товар ${i} з ${quantity}`);
-  }
-
   if (quantity <= 0) {
     console.log(`Немає товарів для пакування`);
     return;
+  }
+
+  for (let i = 1; i <= quantity; i += 1) {
+    console.log(`Пакуємо товар ${i} з ${quantity}`);
   }
 }
 
